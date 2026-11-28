@@ -1,3 +1,3 @@
 project: oss-hw2-1036
 owner: chaseonguk
-status: main-chaseonguk
+status: merged-1036 by chaseonguk
